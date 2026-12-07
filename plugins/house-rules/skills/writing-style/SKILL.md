@@ -136,6 +136,8 @@ naming a state in the UI.
 
 - **Never print a ledger word to a customer** — `credit`, `comp`, `quota`, `waived by`. Say what makes the
   line cheap and whose benefit it is: `Free with Lloyd's membership`, not `Paid with credit`.
+- **Say `credit card`, not just `card`.** A bare `card` doesn't say which card is meant.
+  `Add a credit card`, not `Add a card`; `credit card only`, not `card only`.
 - **`Free` vs `$0`.** Say `Free` only when the customer never paid. A line that nets to zero because money
   already moved says `$0`. Before shipping a zero, find the row's paid-for-it case and check which it is.
 - **Never claim irrevocability the contract doesn't have.** "Non-refundable," "all sales final," "no
@@ -191,7 +193,7 @@ voice above, first-person plural and all. Judge them by the general rules, not t
 6. Every status label, chip, and empty state: read it as someone who doesn't know the schema. If it leaks
    an internal state or bare jargon without saying what it means for them, rewrite it.
 7. Is a sentence there because the reader needs it, or because the writer knew it? Remove context narration.
-8. Money lines: no ledger words, `Free` vs `$0` correct, no unbacked irrevocability claim, formatting right.
+8. Money lines: no ledger words, `credit card` not a bare `card`, `Free` vs `$0` correct, no unbacked irrevocability claim, formatting right.
 9. Does this contradict any other surface describing the same fact?
 10. Read it aloud. If you'd never say it, rewrite it.
 
